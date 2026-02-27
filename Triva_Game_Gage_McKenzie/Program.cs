@@ -27,7 +27,7 @@ namespace Trivia_Game_Gage_McKenzie
             
             while(trivia)
             {
-                for (int i = 0; i < questions.Count(); i++)
+                for (int i = 0; i == questions.Count(); i++)
                 {
                     Console.WriteLine("press any key to continue");
 
@@ -41,7 +41,7 @@ namespace Trivia_Game_Gage_McKenzie
                         
                         Console.WriteLine($"{name}: {score}/{questions.Count()}");
                         Console.WriteLine($"Question {i + 1}: {questions[i]}");
-                        int num = randomnum1.Next(1, 5);
+                        int num = randomnum1.Next(5, 10);
                         if (num == 1)
                         {
 
@@ -161,7 +161,7 @@ namespace Trivia_Game_Gage_McKenzie
                                 else { Console.WriteLine("Incorrect"); }
                             }
                             count = 1;
-                            playerAnswerChecker.Remove(playerAnswerChecker[0]);
+                            playerAnswerChecker.Remove(playerAnswerChecker[i]);
                         }
                         else if (input.Key == ConsoleKey.D3)
                         {
